@@ -267,7 +267,7 @@ h1{font-size:min(3.1rem,3.6vw)}
 <header>
 <button class="brand" data-page="0"><img data-img="logo" alt="">凌田家校</button>
 <nav aria-label="汇报章节">
-<button data-page="0">开场</button><button data-page="1">第一通电话</button><button data-page="2">校园观察</button><button data-page="3">第二通电话</button><button data-page="4">学期档案</button><button data-page="5">家校携手</button>
+<button data-page="0">开场</button><button data-page="1">第一通电话</button><button data-page="2">校园观察</button><button data-page="3">第二通电话</button><button data-page="4">学期档案</button><button data-page="5">系统功能</button><button data-page="11">角色</button><button data-page="12">家校携手</button>
 </nav>
 <div class="row"><button id="cast" class="outline"><i class="castIcon"></i>窗口投屏</button><button id="full" title="全屏切换 F" aria-label="全屏切换">⛶</button></div>
 </header>
@@ -348,17 +348,6 @@ h1{font-size:min(3.1rem,3.6vw)}
 <div class="band"><b>初中三年</b>六份学期档案，连成自己的三年成长记录</div>
 <div class="timeline"><span>初一上</span><span>初一下</span><span>初二上</span><span>初二下</span><span>初三上</span><span>初三下</span></div>
 </section>
-<section data-title="家校双向沟通">
-<div class="split closing">
-<div><div class="kicker">家校融合教育工作汇报 · 谢谢大家</div>
-<h2>让在外的父母，<br>也能参与<em>孩子的成长</em></h2>
-<p>“这件事我记得，我来讲给你听。”</p>
-<div class="row actions"><button class="primary" data-page="0">返回封面</button><button id="extras" class="outline">补充演示</button></div></div>
-<div class="panel follow">
-<div><h3>假如小安在电话里说</h3><p>“我愿意给同桌讲题，可站起来给全班讲，我有点紧张。”</p></div>
-<div><h3>父母可以写进“成长关注”</h3><p>“他跟我们说了这份紧张。能请您留意一下他在小组里讲题时的感受吗？”</p></div>
-<div><h3>家校可以和小安商量</h3><p>“下次先讲给小组里的两三个同学听，你觉得怎么样？”</p></div>
-</div></div></section>
 
 
 
@@ -371,53 +360,6 @@ h1{font-size:min(3.1rem,3.6vw)}
 
 
 
-<section data-title="共育方案">
-<div class="kicker">解决方案 · 家校协作流程</div>
-<h2>围绕孩子的一件事，<em>家校接力跟进</em></h2>
-<p>从家庭观察到亲子任务，从作业错题到专属练习，家校都可以沿着这五步跟进。</p>
-<div class="steps">
-<div><b>01</b><h3>发现问题</h3><p>家长提交成长关注，老师也能通过“今日校园观察”记录在校表现。</p></div>
-<div><b>02</b><h3>设计任务</h3><p>老师确定目标、步骤和提交要求，发给全班或个人。</p></div>
-<div><b>03</b><h3>家庭实践</h3><p>孩子尝试，家长陪伴。用文字、照片或音视频记录过程。</p></div>
-<div><b>04</b><h3>教师点评</h3><p>老师查看提交，指出哪一步有进步，给出下一次建议。</p></div>
-<div><b>05</b><h3>回看成长</h3><p>对照档案里的任务和点评，共同决定下周练什么。</p></div>
-</div>
-<div class="band"><b>AI 如何参与</b><span>AI 可以整理家长描述、起草任务和点评。老师结合对孩子的了解修改内容，决定是否发布。</span></div>
-</section>
-<section data-title="任务设计">
-<div class="split">
-<div><div class="kicker">解决方案 · 任务设计示例</div>
-<div class="quote">“一看到满页作业，<br>他就把本子合上了。”</div>
-<p>家长描述的是一个具体动作。老师可以先和孩子确认，最难的是题目本身，还是不知道从哪儿开始。</p>
-<div class="band">这周先观察一件事<br>孩子能否自己选出第一步？</div></div>
-<div class="task"><span>亲子任务卡　 /　情绪社交　·　20 分钟</span><h3>作业压力小侦探</h3>
-<p><b>一起准备</b>拿出纸笔，列出今天要做的事。</p>
-<p><b>可以这样说</b>“你想先试哪一小项？”</p>
-<p><b>一起这样做</b>孩子选一项，先试 5 分钟。家长等孩子开口，再提供帮助。</p>
-<p><b>遇到困难</b>可以先试 2 分钟，或只圈出第一题。</p>
-<p><b>提交记录</b>写下孩子的选择和一句原话。</p>
-</div>
-</div>
-</section>
-<section data-title="案例演示">
-<div class="kicker">互动案例 · 本地模拟</div>
-<h2>一条成长关注，<em>如何得到回应？</em></h2>
-<div class="demoGrid">
-<div><div id="stages"></div><button id="reset">↺　重置案例</button></div>
-<div class="panel" id="sim" aria-live="polite"></div>
-</div>
-</section>
-<section data-title="学生与班级概览">
-<div class="split gallery">
-<div><div class="kicker">共育流程 · 早期版本实拍</div>
-<h2>从发布到参与，<br><em>看看各端怎么用</em></h2>
-<div class="choices" id="choices"></div>
-<div id="detail" aria-live="polite"><h3></h3><p></p></div>
-<button class="outline" id="enlarge">放大截图　＋</button>
-</div>
-<div class="display"><button class="phone" id="screen" title="放大查看"><img alt=""></button></div>
-</div>
-</section>
 <section data-title="课堂讲评">
   <div class="topic">
     <div>
@@ -514,6 +456,64 @@ h1{font-size:min(3.1rem,3.6vw)}
 <div class="tabs" id="roles"></div>
 <div class="panel role"><img id="portrait" alt=""><div id="features" aria-live="polite"></div></div>
 </section>
+<section data-title="家校双向沟通">
+<div class="split closing">
+<div><div class="kicker">家校融合教育工作汇报 · 谢谢大家</div>
+<h2>让在外的父母，<br>也能参与<em>孩子的成长</em></h2>
+<p>“这件事我记得，我来讲给你听。”</p>
+<div class="row actions"><button class="primary" data-page="0">返回封面</button><button id="extras" class="outline">补充演示</button></div></div>
+<div class="panel follow">
+<div><h3>假如小安在电话里说</h3><p>“我愿意给同桌讲题，可站起来给全班讲，我有点紧张。”</p></div>
+<div><h3>父母可以写进“成长关注”</h3><p>“他跟我们说了这份紧张。能请您留意一下他在小组里讲题时的感受吗？”</p></div>
+<div><h3>家校可以和小安商量</h3><p>“下次先讲给小组里的两三个同学听，你觉得怎么样？”</p></div>
+</div></div></section>
+<section data-title="共育方案">
+<div class="kicker">解决方案 · 家校协作流程</div>
+<h2>围绕孩子的一件事，<em>家校接力跟进</em></h2>
+<p>从家庭观察到亲子任务，从作业错题到专属练习，家校都可以沿着这五步跟进。</p>
+<div class="steps">
+<div><b>01</b><h3>发现问题</h3><p>家长提交成长关注，老师也能通过“今日校园观察”记录在校表现。</p></div>
+<div><b>02</b><h3>设计任务</h3><p>老师确定目标、步骤和提交要求，发给全班或个人。</p></div>
+<div><b>03</b><h3>家庭实践</h3><p>孩子尝试，家长陪伴。用文字、照片或音视频记录过程。</p></div>
+<div><b>04</b><h3>教师点评</h3><p>老师查看提交，指出哪一步有进步，给出下一次建议。</p></div>
+<div><b>05</b><h3>回看成长</h3><p>对照档案里的任务和点评，共同决定下周练什么。</p></div>
+</div>
+<div class="band"><b>AI 如何参与</b><span>AI 可以整理家长描述、起草任务和点评。老师结合对孩子的了解修改内容，决定是否发布。</span></div>
+</section>
+<section data-title="任务设计">
+<div class="split">
+<div><div class="kicker">解决方案 · 任务设计示例</div>
+<div class="quote">“一看到满页作业，<br>他就把本子合上了。”</div>
+<p>家长描述的是一个具体动作。老师可以先和孩子确认，最难的是题目本身，还是不知道从哪儿开始。</p>
+<div class="band">这周先观察一件事<br>孩子能否自己选出第一步？</div></div>
+<div class="task"><span>亲子任务卡　 /　情绪社交　·　20 分钟</span><h3>作业压力小侦探</h3>
+<p><b>一起准备</b>拿出纸笔，列出今天要做的事。</p>
+<p><b>可以这样说</b>“你想先试哪一小项？”</p>
+<p><b>一起这样做</b>孩子选一项，先试 5 分钟。家长等孩子开口，再提供帮助。</p>
+<p><b>遇到困难</b>可以先试 2 分钟，或只圈出第一题。</p>
+<p><b>提交记录</b>写下孩子的选择和一句原话。</p>
+</div>
+</div>
+</section>
+<section data-title="案例演示">
+<div class="kicker">互动案例 · 本地模拟</div>
+<h2>一条成长关注，<em>如何得到回应？</em></h2>
+<div class="demoGrid">
+<div><div id="stages"></div><button id="reset">↺　重置案例</button></div>
+<div class="panel" id="sim" aria-live="polite"></div>
+</div>
+</section>
+<section data-title="学生与班级概览">
+<div class="split gallery">
+<div><div class="kicker">共育流程 · 早期版本实拍</div>
+<h2>从发布到参与，<br><em>看看各端怎么用</em></h2>
+<div class="choices" id="choices"></div>
+<div id="detail" aria-live="polite"><h3></h3><p></p></div>
+<button class="outline" id="enlarge">放大截图　＋</button>
+</div>
+<div class="display"><button class="phone" id="screen" title="放大查看"><img alt=""></button></div>
+</div>
+</section>
 </main>
 <footer>
 <div class="row"><button id="menu">☰ 目录</button><button id="notes">讲稿</button><button id="backMain" hidden>返回主讲</button><span class="hint">← → 翻页</span></div>
@@ -532,7 +532,7 @@ h1{font-size:min(3.1rem,3.6vw)}
 <div class="row"><h3>小程序窗口投屏</h3><button data-close id="end">关闭 ×</button></div>
 <div id="setup"><p>在电脑微信或微信开发者工具中打开凌田家校。点击下方按钮，在浏览器的“窗口”列表中选择小程序窗口。</p>
 <p>画面将在右侧持续显示。请在小程序窗口操作，回到本页用方向键或底部按钮翻页。收起后仍保持连接。</p>
-<p id="status" role="status"></p><button id="share" class="primary">选择窗口</button><button data-page="9">查看离线截图</button></div>
+<p id="status" role="status"></p><button id="share" class="primary">选择窗口</button><button data-page="13">查看离线截图</button></div>
 
 </dialog>
 <script>
@@ -573,7 +573,9 @@ const notes = [
 
 ];
 notes.splice(10,0,...[["把手机拍下的答卷放到教室大屏，先让学生说出解题思路，再对照批注讲。", "点开电脑看板，先请听众判断第二题错在哪里。说明小程序的课堂投屏是教师教学功能，右上角的窗口投屏是本次汇报的演示工具。"], ["家长需要知道做哪些题、交到哪里，老师也需要知道谁已提交。", "按顺序切换题库、新建作业和家庭作答，特别指出是否通知家长、是否允许上传是两个独立选项。"], ["把答卷上的符号和具体题目、知识点关联起来，老师就有了下一次讲评的依据。", "日常作业看原图，考试看批改台。两条流程都需要教师复核。同步前请核对学生与题目，修改分数后再次同步。"], ["老师要判断哪些内容值得全班重讲，家庭更关心孩子下次可以怎么练。", "结合示例讲清口径。班级出错率按出错学生去重，个人按出错题次计算，掌握度看得分率。页面数字均为演示数据。"], ["知道孩子哪里薄弱以后，老师还需要合适的练习来验证他是否真正理解。", "展示怎样选知识点、调整试题、发给孩子。学生在纸上作答后交老师拍照批改，后续可再次查看相关知识点。"], ["一条点评、一次回访、一份学生分享，都能成为下一次家校交流的起点。", "选择现场关心的角色展开。语音助手可以查询和发起操作，写入前有确认环节。学校端可管理名单并批量导入成绩。"]]);
-const mainCount=6;
+const tail=notes.splice(5,5);
+notes.push(...tail);
+const mainCount=13;
 let resume=0;
 $('#extras').onclick=()=>$('#menu').click();
 $('#speech p').style.whiteSpace='pre-line';
@@ -600,13 +602,14 @@ pages.forEach((page,i)=>{
   dot.title=number(i<mainCount?i:i-mainCount)+' '+page.dataset.title;
   dot.setAttribute('aria-label',dot.title);
 });
+const chapters={0:'主讲 · 小安家里的两通电话',5:'主讲 · 系统功能',[mainCount]:'补充演示'};
 pages.forEach((page,i)=>{
-  if(i===0 || i===mainCount){
+  if(i in chapters){
     const heading=document.createElement('strong');
-    heading.textContent=i===0?'主讲 · 小安家里的两通电话':'补充演示';
+    heading.textContent=chapters[i];
     $('#directory').append(heading);
   }
-  makeButton('#directory',number(i<mainCount?i:i-mainCount)+'?'+page.dataset.title,()=>go(i));
+  makeButton('#directory',number(i<mainCount?i:i-mainCount)+'　'+page.dataset.title,()=>go(i));
 });
 $('#menu').onclick=()=>{
   selectButton('#directory',current);
@@ -620,7 +623,7 @@ function go(i){
   const extra=i>=mainCount;
   if(!extra)resume=i;
   if(i===3)all('#set7 button')[1].click();
-  selectButton('nav',i);
+  selectButton('nav',extra?-1:[0,1,2,3,4,5,5,5,5,5,5,6,7][i]);
   selectButton('#dots',i);
   all('#dots button').forEach((dot,n)=>dot.hidden=(n>=mainCount)!==extra);
   const position=extra?i-mainCount:i;
