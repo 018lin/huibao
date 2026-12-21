@@ -306,7 +306,7 @@ h1{font-size:min(3.1rem,3.6vw)}
 <header>
 <button class="brand" data-page="0"><img data-img="logo" alt="">凌田家校</button>
 <nav aria-label="汇报章节">
-<button data-page="0">开场</button><button data-page="1">第一通电话</button><button data-page="2">校园观察</button><button data-page="3">第二通电话</button><button data-page="4">学期档案</button><button data-page="6">系统功能</button><button data-page="11">业务闭环</button><button data-page="12">运营现状</button><button data-page="13">建设方向</button><button data-page="14">致谢</button>
+<button data-page="0">开场</button><button data-page="1">第一通电话</button><button data-page="2">校园观察</button><button data-page="3">第二通电话</button><button data-page="4">学期档案</button><button data-page="6">系统功能</button><button data-page="11">业务闭环</button><button data-page="12">运营现状</button><button data-page="13">建设方向</button><button data-page="14">结语</button>
 </nav>
 <div class="row"><button id="cast" class="outline"><i class="castIcon"></i>窗口投屏</button><button id="full" title="全屏切换 F" aria-label="全屏切换">⛶</button></div>
 </header>
@@ -537,10 +537,9 @@ h1{font-size:min(3.1rem,3.6vw)}
 <div><b>2027 年 2 月底</b><h3>内测结束 · 正式上线</h3><p>内测收官，全校教师与家庭正式开始使用。</p></div>
 </div>
 </section>
-<section data-title="致谢" class="thanks">
-<div class="kicker">家校融合教育工作汇报 · 谢谢大家</div>
-<h2>谢谢各位的<em>时间与指正</em></h2>
-<p>今天汇报的每一条，都来自这一个多月老师和家长的真实使用。不足之处，请各位多提意见。</p>
+<section data-title="结语" class="thanks">
+<div class="kicker">家校融合教育工作汇报 · 结语</div>
+<h2>让老师从重复里抽身，让家长问得出具体的话，<br>让孩子<em>被看见、被记住</em>，让学校沉淀自己的资产</h2>
 <div class="row actions"><button class="primary" data-page="0">返回封面</button><button id="extras" class="outline">补充演示</button></div>
 </section>
 <section data-title="共育方案">
@@ -645,7 +644,7 @@ const notes = [
  ["最后用一张图把整个系统串起来。上面这一圈是最主要的闭环：老师布置任务，家庭带着孩子实践并提交记录，老师批阅点评，家长在教师反馈和成长档案里回看，然后回到起点，进入下一周。下面三条线是它的来源：老师看见的校园观察、家长说的成长关注、孩子说的小心事，最终都汇进成长档案。AI 在其中只负责起草，任务、点评和推送都要人确认才会生效。","先沿着五步讲完一圈，再指下面三条线，最后停在成长档案上。"],
  ["这一页是系统里真实跑出来的数据。21 位老师参加内测，全校 923 名学生的名单和 923 个家长账号都已经导入，并且每个家长都绑定到了自己的孩子，一共 24 个班级。从 11 月 19 日到现在，老师一共记下 69 条校园观察。家长那边提了 6 条成长关注，老师已经回应 3 条。目前有 190 个家庭激活了账号，其余名单要等管理员激活后才能登录。","先指四个数字，再讲“成长记录”这一栏。数字截至 12 月 21 日，现场可以按最新后台数据更新。"],
  ["最后讲下一步。前面这些功能，都建立在作业和考试的数据上；下一阶段，我们要把内容的源头也握在学校自己手里。第一，自有题库：作业和考试用过的每一道题自动入库，标注知识点、难度和来源，三年下来，学校就有一份属于自己的题库资产。第二，自由组卷：按班级、学科、知识点和难度自由抽题成卷，AI 学情分析指出哪一块薄弱，组卷时就多抽哪一块。第三，作业 AI 批改：拍照即批，客观题自动判分，主观题给出批注和评分建议，老师复核后生效。第四，考试 AI 阅卷：整张卷子批量扫描阅卷，成绩、错题和知识点掌握度一次生成，直接回到学情分析和成长档案。\n\n题目进题库，题库组试卷，试卷经 AI 批改和阅卷，结果回流学情，学情再指导下一次组卷。老师从重复批改里抽身，把时间留给讲评和沟通。\n\n时间上也有明确安排：2027 年 1 月底完成整体研发，2 月底内测结束、正式上线。","按 01 到 04 依次讲，再讲闭环，最后落到两个时间节点上。AI 的结果仍由老师确认后生效。"],
- ["今天的汇报就到这里。今天讲的每一条，都来自这一个多月老师和家长的真实使用。不足之处，请各位领导、老师多提意见，我们继续改。谢谢大家。","留出提问时间。补充演示在左下角目录里，可以按现场关心的问题展开。"],
+ ["最后用一句话收尾。让老师从重复里抽身，让家长问得出具体的话，让孩子被看见、被记住，让学校沉淀自己的资产。今天讲的每一件事，都在这句话里。","念完停三秒，再留出提问时间。补充演示在左下角目录里，可以按现场关心的问题展开。"],
  ["老师可以直接布置班级任务。今天我们走另一个方向，从家庭反馈开始。家长提出困扰，老师决定如何回应，孩子参与实践，老师再根据实际过程给反馈。下一周，档案就是讨论的起点。","强调 AI 草稿需要老师核实和确认。"],
  ["把“培养主动性”缩小成一个能观察的动作，就是请孩子自己选第一项。即使今天只圈出第一题，老师也知道他卡在哪儿，下一步能给出更具体的建议。","请听众试着说一句不会催促孩子的开场白。"],
  ["接下来我切换家长和教师视角。大家可以留意，家长记录的那句话会出现在批阅页，老师给出的建议也能在档案里回看。","按蓝色按钮走完五步。可以改写家庭记录，再填写点评。示例草稿已预置，改写家庭记录后请相应调整点评。"],
@@ -678,7 +677,7 @@ pages.forEach((page,i)=>{
   dot.title=number(i<mainCount?i:i-mainCount)+' '+page.dataset.title;
   dot.setAttribute('aria-label',dot.title);
 });
-const chapters={0:'主讲 · 小安家里的两通电话',5:'主讲 · 系统功能',12:'主讲 · 现状与建设方向',14:'主讲 · 致谢',[mainCount]:'补充演示'};
+const chapters={0:'主讲 · 小安家里的两通电话',5:'主讲 · 系统功能',12:'主讲 · 现状与建设方向',14:'主讲 · 结语',[mainCount]:'补充演示'};
 pages.forEach((page,i)=>{
   if(i in chapters){
     const heading=document.createElement('strong');
