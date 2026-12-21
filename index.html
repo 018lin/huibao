@@ -260,7 +260,7 @@ h1{font-size:min(3.1rem,3.6vw)}
 <header>
 <button class="brand" data-page="0"><img data-img="logo" alt="">凌田家校</button>
 <nav aria-label="汇报章节">
-<button data-page="0">开场</button><button data-page="1">第一通电话</button><button data-page="2">校园观察</button><button data-page="3">第二通电话</button><button data-page="4">学期档案</button><button data-page="5">系统功能</button><button data-page="11">家校携手</button>
+<button data-page="0">开场</button><button data-page="1">第一通电话</button><button data-page="2">校园观察</button><button data-page="3">第二通电话</button><button data-page="4">学期档案</button><button data-page="5">系统功能</button><button data-page="10">家校携手</button>
 </nav>
 <div class="row"><button id="cast" class="outline"><i class="castIcon"></i>窗口投屏</button><button id="full" title="全屏切换 F" aria-label="全屏切换">⛶</button></div>
 </header>
@@ -307,7 +307,7 @@ h1{font-size:min(3.1rem,3.6vw)}
 <h2>老师在课堂上<em>看见了什么？</em></h2>
 
 <blockquote>“小安看到同桌没听懂，就画了两根一样长的纸条，解释两个分数怎么比大小。”</blockquote>
-      <div class="choices" id="set6"></div>
+      <div class="choices" id="set5"></div>
       <div class="desc" aria-live="polite"><h3></h3><p></p></div>
       <div class="path"></div>
     </div>
@@ -320,7 +320,7 @@ h1{font-size:min(3.1rem,3.6vw)}
 <div class="kicker">第二通电话 · 家长端情境演示</div>
 <h2>这一次，家长有了<em>一句具体的话可问</em></h2>
 
-      <div class="choices" id="set7"></div>
+      <div class="choices" id="set6"></div>
       <div class="desc" aria-live="polite"><h3></h3><p></p></div>
       <div class="path"></div><div class="band call">“小安，听说你今天画纸条给同桌讲分数了。你能不能也画给我看看？”</div>
 
@@ -413,28 +413,13 @@ h1{font-size:min(3.1rem,3.6vw)}
     </figure>
   </div>
 </section>
-<section data-title="专属练习">
-  <div class="topic">
-    <div>
-      <div class="kicker">已实现功能 · AI 一键组卷</div>
-      <h2>从一道错题，<br><em>到一份专属练习</em></h2>
-      <p class="lead">知道孩子哪里薄弱以后，老师还需要合适的练习来验证他是否真正理解。</p>
-      <div class="choices" id="set4"></div>
-      <div class="desc" aria-live="polite"><h3></h3><p></p></div>
-      <div class="path"></div>
-    </div>
-    <figure><button aria-label="放大页面截图"><img alt=""></button>
-      <figcaption>项目页面渲染 · 示例数据　＋ 放大</figcaption>
-    </figure>
-  </div>
-</section>
 <section data-title="日常协作">
   <div class="topic">
     <div>
       <div class="kicker">已实现功能 · 协作工具</div>
       <h2>从日常记录，<br><em>到持续跟进</em></h2>
       <p class="lead">一条点评、一次回访、一份学生分享，都能成为下一次家校交流的起点。</p>
-      <div class="choices" id="set5"></div>
+      <div class="choices" id="set4"></div>
       <div class="desc" aria-live="polite"><h3></h3><p></p></div>
       <div class="path"></div>
     </div>
@@ -519,7 +504,7 @@ h1{font-size:min(3.1rem,3.6vw)}
 <div class="row"><h3>小程序窗口投屏</h3><button data-close id="end">关闭 ×</button></div>
 <div id="setup"><p>在电脑微信或微信开发者工具中打开凌田家校。点击下方按钮，在浏览器的“窗口”列表中选择小程序窗口。</p>
 <p>画面将在右侧持续显示。请在小程序窗口操作，回到本页用方向键或底部按钮翻页。收起后仍保持连接。</p>
-<p id="status" role="status"></p><button id="share" class="primary">选择窗口</button><button data-page="12">查看离线截图</button></div>
+<p id="status" role="status"></p><button id="share" class="primary">选择窗口</button><button data-page="14">查看离线截图</button></div>
 
 </dialog>
 <script>
@@ -557,10 +542,10 @@ const notes = [
 
 
 ];
-notes.splice(10,0,...[["把手机拍下的答卷放到教室大屏，先让学生说出解题思路，再对照批注讲。", "点开电脑看板，先请听众判断第二题错在哪里。说明小程序的课堂投屏是教师教学功能，右上角的窗口投屏是本次汇报的演示工具。"], ["家长需要知道做哪些题、交到哪里，老师也需要知道谁已提交。", "按顺序切换题库、新建作业和家庭作答，特别指出是否通知家长、是否允许上传是两个独立选项。"], ["把答卷上的符号和具体题目、知识点关联起来，老师就有了下一次讲评的依据。", "日常作业看原图，考试看批改台。两条流程都需要教师复核。同步前请核对学生与题目，修改分数后再次同步。"], ["老师要判断哪些内容值得全班重讲，家庭更关心孩子下次可以怎么练。", "结合示例讲清口径。班级出错率按出错学生去重，个人按出错题次计算，掌握度看得分率。页面数字均为演示数据。"], ["知道孩子哪里薄弱以后，老师还需要合适的练习来验证他是否真正理解。", "展示怎样选知识点、调整试题、发给孩子。学生在纸上作答后交老师拍照批改，后续可再次查看相关知识点。"], ["一条点评、一次回访、一份学生分享，都能成为下一次家校交流的起点。", "选择现场关心的角色展开。语音助手可以查询和发起操作，写入前有确认环节。学校端可管理名单并批量导入成绩。"]]);
+notes.splice(10,0,...[["把手机拍下的答卷放到教室大屏，先让学生说出解题思路，再对照批注讲。", "点开电脑看板，先请听众判断第二题错在哪里。说明小程序的课堂投屏是教师教学功能，右上角的窗口投屏是本次汇报的演示工具。"], ["家长需要知道做哪些题、交到哪里，老师也需要知道谁已提交。", "按顺序切换题库、新建作业和家庭作答，特别指出是否通知家长、是否允许上传是两个独立选项。"], ["把答卷上的符号和具体题目、知识点关联起来，老师就有了下一次讲评的依据。", "日常作业看原图，考试看批改台。两条流程都需要教师复核。同步前请核对学生与题目，修改分数后再次同步。"], ["老师要判断哪些内容值得全班重讲，家庭更关心孩子下次可以怎么练。", "结合示例讲清口径。班级出错率按出错学生去重，个人按出错题次计算，掌握度看得分率。页面数字均为演示数据。"], ["一条点评、一次回访、一份学生分享，都能成为下一次家校交流的起点。", "选择现场关心的角色展开。语音助手可以查询和发起操作，写入前有确认环节。学校端可管理名单并批量导入成绩。"]]);
 const tail=notes.splice(5,5);
 notes.push(...tail);
-const mainCount=12;
+const mainCount=11;
 let resume=0;
 $('#extras').onclick=()=>$('#menu').click();
 $('#speech p').style.whiteSpace='pre-line';
@@ -607,8 +592,8 @@ function go(i){
   pages.forEach((page,n)=>page.classList.toggle('active',n===i));
   const extra=i>=mainCount;
   if(!extra)resume=i;
-  if(i===3)all('#set7 button')[1].click();
-  selectButton('nav',extra?-1:[0,1,2,3,4,5,5,5,5,5,5,6][i]);
+  if(i===3)all('#set6 button')[1].click();
+  selectButton('nav',extra?-1:[0,1,2,3,4,5,5,5,5,5,6][i]);
   selectButton('#dots',i);
   all('#dots button').forEach((dot,n)=>dot.hidden=(n>=mainCount)!==extra);
   const position=extra?i-mainCount:i;
@@ -792,29 +777,6 @@ const sets=[
   ],
   [
     [
-      "generate",
-      "组卷设置",
-      "根据薄弱项选择练习内容",
-      "老师可以指定知识点，也可以参考薄弱项和近 30 天错题。设定年级、学科、题型、难度、题量和每题分值。",
-      "教师查看个人学情 → AI 一键组卷"
-    ],
-    [
-      "paper",
-      "审题发布",
-      "老师决定保留哪道题",
-      "老师逐题换题、锁定或编辑，预览后保存草稿、导出 Word 或发布练习。锁定的题在重新组卷时保留。",
-      "AI 一键组卷 → 编辑 → 发布练习"
-    ],
-    [
-      "learn",
-      "学生练习",
-      "在个人学情页接收练习",
-      "学生打开“我的专属练习”，在纸上按题号作答，交给老师拍照批改。下次再比较两道同类题的解法。",
-      "我的学情 → 学情分析 → 我的专属练习"
-    ]
-  ],
-  [
-    [
       "voice",
       "语音助手",
       "说出想做的事，核对后再执行",
@@ -873,10 +835,10 @@ sets.forEach((items,index)=>{
     image.src=assets[key];
     image.alt=label;
     topic.querySelector('figure button').onclick=()=>zoom(key,label);
-    if(selector==='#set7')topic.querySelector('.call').hidden=key!=='archivean';
+    if(selector==='#set6')topic.querySelector('.call').hidden=key!=='archivean';
   }
   items.forEach((item,i)=>makeButton(selector,item[1],()=>choose(i)));
-  choose(selector==='#set7'?1:0);
+  choose(selector==='#set6'?1:0);
 });
 
 const stages=[
