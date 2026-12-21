@@ -15,7 +15,7 @@ button:focus-visible,textarea:focus{outline:3px solid #44aafa}
 button:disabled{opacity:.35;cursor:default}
 button.primary{background:var(--blue);color:white;box-shadow:0 .45em 1em #045bce24}
 button.primary:hover{background:#004fb8;transform:translateY(-2px)}
-header,footer,.row,nav,.brand,.tabs{display:flex;align-items:center;gap:.7rem}
+header,footer,.row,nav,.brand{display:flex;align-items:center;gap:.7rem}
 header,footer{margin:0 4.4vw;justify-content:space-between;font-size:.88rem}
 header{border-bottom:1px solid var(--line)}
 .brand{padding:0;font-size:1.25rem;letter-spacing:.04em;font-weight:800}
@@ -74,9 +74,8 @@ p{color:var(--soft);line-height:1.8}
 .task h3{font-size:1.85rem;margin:.35em 0 .75em}
 .task p{color:#f3faff;padding:.8rem 0;border-top:1px solid #ffffff42}
 .task b{color:#bcffef;margin-right:1em}
-.tabs{flex-wrap:wrap;margin:.65rem 0 1.2rem;gap:.45rem}
-.tabs button,.choices button{border:1px solid #c9dbec;background:#ffffffa6;font-size:.92rem}
-.tabs button.on,.choices button.on{background:var(--blue);color:white;border-color:var(--blue)}
+.choices button{border:1px solid #c9dbec;background:#ffffffa6;font-size:.92rem}
+.choices button.on{background:var(--blue);color:white;border-color:var(--blue)}
 .demoGrid{display:grid;grid-template-columns:34% 1fr;gap:2.6rem;align-items:center}
 #stages{display:grid;gap:.36rem}
 #stages button{display:flex;align-items:center;gap:1.1rem;text-align:left;color:var(--soft);padding:.65rem 1rem}
@@ -97,11 +96,6 @@ p{color:var(--soft);line-height:1.8}
 .display{display:flex;align-items:center;justify-content:center;position:relative}
 .display:before{content:"";position:absolute;width:100%;aspect-ratio:1;border-radius:50%;background:#c8e7ff;z-index:-1}
 .display .phone{height:min(66vh,35rem)}
-.role{display:grid;grid-template-columns:1fr 2.5fr;align-items:center;gap:2rem;padding:2rem}
-#portrait{width:80%;max-height:12rem;object-fit:contain;justify-self:center}
-.feature{padding:.8rem 0;display:grid;grid-template-columns:7rem 1fr;gap:.8rem}
-.feature+.feature{border-top:1px solid var(--line)}
-.feature p{line-height:1.6}
 .closing h2{font-size:3.2rem;line-height:1.38}
 .follow{display:grid;gap:1.4rem}
 .follow h3{margin-bottom:.4em}
@@ -130,7 +124,7 @@ video{width:100%;height:78vh;object-fit:contain}
 @media(max-width:720px),(max-aspect-ratio:9/10){
 body{grid-template-rows:60px 1fr 60px}main{min-height:0}
 header,footer{margin:0 3vw;font-size:13px}.brand{font-size:17px}.row{gap:.3rem}#full{font-size:18px}
-.split,.cards,.demoGrid,.role{grid-template-columns:minmax(0,1fr);gap:1rem}
+.split,.cards,.demoGrid{grid-template-columns:minmax(0,1fr);gap:1rem}
 h1{font-size:clamp(36px,10vw,60px)}h2,.closing h2,.quote{font-size:1.85rem}
 .art{height:min(78vw,65vh);margin:1.2rem auto;width:80vw}.actions{margin-top:1.4rem}.actions button{padding:.75em 1em}.phone{border-radius:1.25rem;border-width:3px}
 .steps{grid-template-columns:1fr;margin:1rem 0}.steps:before{display:none}.steps b{float:left;margin-right:1rem}.steps h3{margin:0}.steps p{margin-left:4rem}
@@ -138,7 +132,6 @@ h1{font-size:clamp(36px,10vw,60px)}h2,.closing h2,.quote{font-size:1.85rem}
 .cards h3{margin:.4rem 0 1.6rem}.task{padding:1.2rem}
 #stages{display:flex;overflow:auto}#stages button{font-size:.87rem;gap:.35rem;padding:.6rem}
 #sim{min-height:0}#detail{min-height:0}.display .phone{height:min(66vh,125vw)}
-#portrait{height:6rem}.feature{grid-template-columns:1fr;gap:.25rem}
 #dots button:before{width:.5rem;height:.5rem}footer button{padding:.5em}footer .hint{display:none}
 }
 @media(prefers-reduced-motion:reduce){section.active{animation:none}button{transition:none}}
@@ -267,7 +260,7 @@ h1{font-size:min(3.1rem,3.6vw)}
 <header>
 <button class="brand" data-page="0"><img data-img="logo" alt="">凌田家校</button>
 <nav aria-label="汇报章节">
-<button data-page="0">开场</button><button data-page="1">第一通电话</button><button data-page="2">校园观察</button><button data-page="3">第二通电话</button><button data-page="4">学期档案</button><button data-page="5">系统功能</button><button data-page="11">角色</button><button data-page="12">家校携手</button>
+<button data-page="0">开场</button><button data-page="1">第一通电话</button><button data-page="2">校园观察</button><button data-page="3">第二通电话</button><button data-page="4">学期档案</button><button data-page="5">系统功能</button><button data-page="11">家校携手</button>
 </nav>
 <div class="row"><button id="cast" class="outline"><i class="castIcon"></i>窗口投屏</button><button id="full" title="全屏切换 F" aria-label="全屏切换">⛶</button></div>
 </header>
@@ -450,12 +443,6 @@ h1{font-size:min(3.1rem,3.6vw)}
     </figure>
   </div>
 </section>
-<section data-title="角色与功能">
-<div class="kicker">已实现功能 · 四种角色</div>
-<h2>同一个小程序，<em>每个人各有分工</em></h2>
-<div class="tabs" id="roles"></div>
-<div class="panel role"><img id="portrait" alt=""><div id="features" aria-live="polite"></div></div>
-</section>
 <section data-title="家校双向沟通">
 <div class="split closing">
 <div><div class="kicker">家校融合教育工作汇报 · 谢谢大家</div>
@@ -532,7 +519,7 @@ h1{font-size:min(3.1rem,3.6vw)}
 <div class="row"><h3>小程序窗口投屏</h3><button data-close id="end">关闭 ×</button></div>
 <div id="setup"><p>在电脑微信或微信开发者工具中打开凌田家校。点击下方按钮，在浏览器的“窗口”列表中选择小程序窗口。</p>
 <p>画面将在右侧持续显示。请在小程序窗口操作，回到本页用方向键或底部按钮翻页。收起后仍保持连接。</p>
-<p id="status" role="status"></p><button id="share" class="primary">选择窗口</button><button data-page="13">查看离线截图</button></div>
+<p id="status" role="status"></p><button id="share" class="primary">选择窗口</button><button data-page="12">查看离线截图</button></div>
 
 </dialog>
 <script>
@@ -569,13 +556,11 @@ const notes = [
 
 
 
- ['同一件事，家长提供情境，学生表达感受，教师判断和反馈，学校负责组织支持。还可以按现场关心的角色展开具体功能。','点击各个角色切换。界面截图取自已有介绍材料，当前版本布局可能有调整。'],
-
 ];
 notes.splice(10,0,...[["把手机拍下的答卷放到教室大屏，先让学生说出解题思路，再对照批注讲。", "点开电脑看板，先请听众判断第二题错在哪里。说明小程序的课堂投屏是教师教学功能，右上角的窗口投屏是本次汇报的演示工具。"], ["家长需要知道做哪些题、交到哪里，老师也需要知道谁已提交。", "按顺序切换题库、新建作业和家庭作答，特别指出是否通知家长、是否允许上传是两个独立选项。"], ["把答卷上的符号和具体题目、知识点关联起来，老师就有了下一次讲评的依据。", "日常作业看原图，考试看批改台。两条流程都需要教师复核。同步前请核对学生与题目，修改分数后再次同步。"], ["老师要判断哪些内容值得全班重讲，家庭更关心孩子下次可以怎么练。", "结合示例讲清口径。班级出错率按出错学生去重，个人按出错题次计算，掌握度看得分率。页面数字均为演示数据。"], ["知道孩子哪里薄弱以后，老师还需要合适的练习来验证他是否真正理解。", "展示怎样选知识点、调整试题、发给孩子。学生在纸上作答后交老师拍照批改，后续可再次查看相关知识点。"], ["一条点评、一次回访、一份学生分享，都能成为下一次家校交流的起点。", "选择现场关心的角色展开。语音助手可以查询和发起操作，写入前有确认环节。学校端可管理名单并批量导入成绩。"]]);
 const tail=notes.splice(5,5);
 notes.push(...tail);
-const mainCount=13;
+const mainCount=12;
 let resume=0;
 $('#extras').onclick=()=>$('#menu').click();
 $('#speech p').style.whiteSpace='pre-line';
@@ -623,7 +608,7 @@ function go(i){
   const extra=i>=mainCount;
   if(!extra)resume=i;
   if(i===3)all('#set7 button')[1].click();
-  selectButton('nav',extra?-1:[0,1,2,3,4,5,5,5,5,5,5,6,7][i]);
+  selectButton('nav',extra?-1:[0,1,2,3,4,5,5,5,5,5,5,6][i]);
   selectButton('#dots',i);
   all('#dots button').forEach((dot,n)=>dot.hidden=(n>=mainCount)!==extra);
   const position=extra?i-mainCount:i;
@@ -893,29 +878,6 @@ sets.forEach((items,index)=>{
   items.forEach((item,i)=>makeButton(selector,item[1],()=>choose(i)));
   choose(selector==='#set7'?1:0);
 });
-const roles=[
- ['教师','teacher',['课堂与学情','拍照投屏、原图批改、考试复核，从班级学情进入学生档案并组卷。'],['任务与批阅','发布班级或个人任务，查看待点评记录，修改 AI 草稿并发送。'],['家长反馈','语音记录校园观察、处理成长关注，用待办提醒跟进个别学生。']],
- ['家长','parents',['家庭实践','和孩子完成亲子任务并提交记录。有上传权限时，可为日常作业上传作答图片。'],['主动反馈','通过成长关注描述孩子的情况，查看处理进度和老师回复。'],['成长档案','回看任务、教师观察和点评，结合成绩趋势、历史错题和学习建议跟进。']],
- ['学生','student',['我的任务','提交亲子任务成果，查看日常作业、个人学情和老师发布的专属练习。'],['我的小心事','写下不方便当面说的话，查看学校管理员的回复。'],['学习园地','浏览园地内容，发布自己的学习分享。']],
- ['学校管理员','admin',['账号与班级','批量导入师生名单与考试成绩，维护教师、学生、家长与班级关联。'],['任务跟进','查看任务详情和进度，通过成长时间线回看学生记录。'],['学生关怀','查看并回复学生小心事，跟进家校反馈。']]
-];
-function showRole(index){
-  selectButton('#roles',index);
-  const [name,key,...items]=roles[index];
-  $('#portrait').src=assets[key];
-  $('#portrait').alt=name;
-  $('#features').replaceChildren();
-  items.forEach(([title,detail])=>{
-    const row=document.createElement('div');
-    row.className='feature';
-    row.innerHTML='<b></b><p></p>';
-    row.firstChild.textContent=title;
-    row.lastChild.textContent=detail;
-    $('#features').append(row);
-  });
-}
-roles.forEach((role,i)=>makeButton('#roles',role[0],()=>showRole(i)));
-showRole(0);
 
 const stages=[
  ['家长提交关注','成长关注','孩子在家遇到了什么困难？','具体表现','提交给老师'],
