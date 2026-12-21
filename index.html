@@ -271,14 +271,42 @@ h1{font-size:min(3.1rem,3.6vw)}
 .timeline span{text-align:center;padding:.6em 0;border:1px solid var(--line);border-radius:.7rem;background:white;font-size:1.28rem;font-weight:bold}
 .timeline span:first-child{background:var(--blue);color:white}
 #directory strong{grid-column:1/-1}
-@media(max-width:720px){h1{font-size:7.5vw}.timeline{grid-template-columns:repeat(3,1fr)}.terms .cards{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin:1.4rem 0 1.2rem}
+.stats div{border:1px solid #dae7f1;background:var(--paper);border-radius:1.3rem;padding:1.3rem 1.4rem;box-shadow:0 1rem 2rem #26496809}
+.stats b{display:block;font:800 3rem/1.1 Arial;color:var(--blue)}
+.stats span{display:block;font-size:1.06rem;font-weight:700;margin:.3rem 0 .45rem}
+.stats p{font-size:.88rem;line-height:1.6}
+.ops{padding:.9rem 0}
+.ops h2{font-size:2.2rem;margin:.25em 0 .2em}
+.ops .cards{margin:0}
+.ops .band{margin-top:1.1rem;padding:1rem 1.4rem;font-size:.95rem}
+.ops .source{font-size:.8rem;margin-top:.8rem}
+.ops .lead{max-width:44em;font-size:1.08rem;margin-bottom:.2rem}
+.steps.four{grid-template-columns:repeat(4,1fr);gap:1.3rem;margin:1.2rem 0 1rem}
+.steps.four h3{font-size:1.32rem;margin:1rem 0 .45rem}
+.steps.four p{font-size:.92rem;line-height:1.65}
+.ops .label{margin-top:.9rem}
+.roadmap{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:.5rem}
+.roadmap div{border:1px solid #dae7f1;border-left:.28rem solid #0869d8;background:var(--paper);border-radius:1rem;padding:.8rem 1.1rem}
+.roadmap div:last-child{border-left-color:var(--mint)}
+.roadmap b{display:block;font-size:.92rem;color:var(--blue)}
+.roadmap h3{font-size:1.25rem;margin:.1rem 0 .25rem}
+.roadmap p{font-size:.85rem;line-height:1.5}
+.thanks{align-items:center;text-align:center}
+.thanks .kicker{justify-content:center}
+.thanks .kicker:before{display:none}
+.thanks h2{font-size:3rem;line-height:1.35;margin:.35em 0 .5em}
+.thanks p{font-size:1.15rem;max-width:36em}
+.thanks .actions{justify-content:center;margin-top:2rem}
+@media(max-width:720px),(max-aspect-ratio:9/10){.steps.four{grid-template-columns:1fr;gap:.9rem}.ops .lead{font-size:1rem}.roadmap{grid-template-columns:1fr;gap:.7rem}.thanks h2{font-size:2.1rem}.thanks p{font-size:1rem}}
+@media(max-width:720px){h1{font-size:7.5vw}.timeline{grid-template-columns:repeat(3,1fr)}.terms .cards{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr;gap:.7rem}.stats div{padding:1rem}.stats b{font-size:2.2rem}}
 </style>
 </head>
 <body>
 <header>
 <button class="brand" data-page="0"><img data-img="logo" alt="">凌田家校</button>
 <nav aria-label="汇报章节">
-<button data-page="0">开场</button><button data-page="1">第一通电话</button><button data-page="2">校园观察</button><button data-page="3">第二通电话</button><button data-page="4">学期档案</button><button data-page="6">系统功能</button><button data-page="11">家校携手</button><button data-page="12">业务闭环</button>
+<button data-page="0">开场</button><button data-page="1">第一通电话</button><button data-page="2">校园观察</button><button data-page="3">第二通电话</button><button data-page="4">学期档案</button><button data-page="6">系统功能</button><button data-page="11">业务闭环</button><button data-page="12">运营现状</button><button data-page="13">建设方向</button><button data-page="14">致谢</button>
 </nav>
 <div class="row"><button id="cast" class="outline"><i class="castIcon"></i>窗口投屏</button><button id="full" title="全屏切换 F" aria-label="全屏切换">⛶</button></div>
 </header>
@@ -457,17 +485,6 @@ h1{font-size:min(3.1rem,3.6vw)}
     </figure>
   </div>
 </section>
-<section data-title="家校双向沟通">
-<div class="split closing">
-<div><div class="kicker">家校融合教育工作汇报 · 谢谢大家</div>
-<h2>让在外的父母，<br>也能参与<em>孩子的成长</em></h2>
-<p>“这件事我记得，我来讲给你听。”</p>
-<div class="row actions"><button class="primary" data-page="0">返回封面</button><button id="extras" class="outline">补充演示</button></div></div>
-<div class="panel follow">
-<div><h3>假如小安在电话里说</h3><p>“我愿意给同桌讲题，可站起来给全班讲，我有点紧张。”</p></div>
-<div><h3>父母可以写进“成长关注”</h3><p>“他跟我们说了这份紧张。能请您留意一下他在小组里讲题时的感受吗？”</p></div>
-<div><h3>家校可以和小安商量</h3><p>“下次先讲给小组里的两三个同学听，你觉得怎么样？”</p></div>
-</div></div></section>
 <section data-title="业务闭环" class="loop">
 <div class="kicker">整个系统 · 业务闭环</div>
 <h2>一张图看全，<em>家校怎样转起来</em></h2>
@@ -485,6 +502,46 @@ h1{font-size:min(3.1rem,3.6vw)}
 <article class="panel"><b>孩子说的</b><h3>我的小心事</h3><p>倾诉 → 管理员回复 → 学生查看</p></article>
 </div>
 <div class="band"><b>沉淀</b><span>所有记录汇入成长档案，学期末成为学期档案，初中三年连成成长记录。AI 只负责起草，任务、点评和推送都要人确认后才生效。</span></div>
+</section>
+<section data-title="运营现状" class="ops">
+<div class="kicker">运营现状 · 截至 2026 年 12 月 21 日</div>
+<h2>内测一个月，<em>系统里已经有什么</em></h2>
+<div class="stats">
+<div><b>21</b><span>位内测教师</span><p>教师账号共 37 个，其中 13 位已提交校园观察</p></div>
+<div><b>923</b><span>名学生</span><p>全校名单已导入，共 24 个班级</p></div>
+<div><b>923</b><span>个家长账号</span><p>已导入，全部绑定到自己的孩子</p></div>
+<div><b>109</b><span>条校园观察</span><p>11 月 19 日至今，均由 AI 整理</p></div>
+</div>
+<div class="cards loop-lines">
+<article class="panel"><b>成长记录</b><h3>100 条已推送给家长</h3><p>累计通知家长 333 人次，涉及 114 名学生；其余 9 条还在草稿或审核中。</p></article>
+<article class="panel"><b>家校互动</b><h3>6 条成长关注</h3><p>家长提出 6 条，老师已回应 3 条；发布亲子任务 8 个。</p></article>
+<article class="panel"><b>账号启用</b><h3>190 个家庭已激活</h3><p>家长和学生账号各 190 个已激活，其余名单待管理员激活后登录。</p></article>
+</div>
+<div class="band"><b>下一步</b><span>名单和账号已经铺满全校，接下来是让更多家庭第一次登录，让更多老师每天记下一条。</span></div>
+<p class="source">数据来自系统后台统计 · 累计登录 297 次，成长档案回看 132 次</p>
+</section>
+<section data-title="建设方向" class="ops">
+<div class="kicker">建设方向 · 下一阶段</div>
+<h2>下一步，<em>把题库和阅卷握在自己手里</em></h2>
+<p class="lead">接下来把内容的源头也握在学校手里：题目、试卷、批改和阅卷，都成为学校自己的资产。</p>
+<div class="steps four">
+<div><b>01</b><h3>自有题库</h3><p>作业和考试用过的每一道题自动入库，标注知识点、难度和来源。三年下来，学校拥有属于自己的题库资产。</p></div>
+<div><b>02</b><h3>自由组卷</h3><p>按班级、学科、知识点和难度自由抽题成卷。AI 学情分析指出哪一块薄弱，组卷时就多抽哪一块。</p></div>
+<div><b>03</b><h3>作业 AI 批改</h3><p>拍照即批。客观题自动判分，主观题给出批注和评分建议，老师复核确认后才生效。</p></div>
+<div><b>04</b><h3>考试 AI 阅卷</h3><p>整张卷子批量扫描阅卷，成绩、错题和知识点掌握度一次生成，直接回到学情分析和成长档案。</p></div>
+</div>
+<div class="band"><b>闭环</b><span>题目进题库，题库组试卷，试卷经 AI 批改和阅卷，结果回流学情，学情再指导下一次组卷。老师从重复批改里抽身，把时间留给讲评和沟通。</span></div>
+<div class="label">时间规划</div>
+<div class="roadmap">
+<div><b>2027 年 1 月底</b><h3>完成整体研发</h3><p>题库、组卷、批改和阅卷全部打通。</p></div>
+<div><b>2027 年 2 月底</b><h3>内测结束 · 正式上线</h3><p>内测收官，全校教师与家庭正式开始使用。</p></div>
+</div>
+</section>
+<section data-title="致谢" class="thanks">
+<div class="kicker">家校融合教育工作汇报 · 谢谢大家</div>
+<h2>谢谢各位的<em>时间与指正</em></h2>
+<p>今天汇报的每一条，都来自这一个多月老师和家长的真实使用。不足之处，请各位多提意见。</p>
+<div class="row actions"><button class="primary" data-page="0">返回封面</button><button id="extras" class="outline">补充演示</button></div>
 </section>
 <section data-title="共育方案">
 <div class="kicker">解决方案 · 家校协作流程</div>
@@ -551,7 +608,7 @@ h1{font-size:min(3.1rem,3.6vw)}
 <div class="row"><h3>小程序窗口投屏</h3><button data-close id="end">关闭 ×</button></div>
 <div id="setup"><p>在电脑微信或微信开发者工具中打开凌田家校。点击下方按钮，在浏览器的“窗口”列表中选择小程序窗口。</p>
 <p>画面将在右侧持续显示。请在小程序窗口操作，回到本页用方向键或底部按钮翻页。收起后仍保持连接。</p>
-<p id="status" role="status"></p><button id="share" class="primary">选择窗口</button><button data-page="15">查看离线截图</button></div>
+<p id="status" role="status"></p><button id="share" class="primary">选择窗口</button><button data-page="17">查看离线截图</button></div>
 
 </dialog>
 <script>
@@ -585,14 +642,16 @@ const notes = [
  ["除了观察记录，作业和考试里留下的答卷也是档案的来源。批改完的答卷不只是存档，还能回到课堂。比如小禾这道 5/6 和 7/9 的比较题，老师把原图放到大屏，先请学生说出思路，再对照批注把通分这一步讲清楚。","点开电脑看板，先请听众判断第二题错在哪里。说明小程序的课堂投屏是教师教学功能，右上角的窗口投屏是本次汇报的演示工具。"],
  ["课堂讲评解决的是这一道题，一学期的错题连起来看才是学情。老师按知识点看班级出错人数和掌握度，判断哪些内容值得全班重讲；家庭看的是孩子自己的趋势，和下次可以怎么练。","结合示例讲清口径。班级出错率按出错学生去重，个人按出错题次计算，掌握度看得分率。页面数字均为演示数据。"],
  ["前面这些记录，最后都要有人跟进。老师用语音助手查记录、发点评，用待办提醒约定下一次回访；学生可以在学习园地分享自己的做法；学校导入成绩后，家庭也能及时看到。一条点评、一次回访、一份学生分享，都能成为下一次家校交流的起点。","选择现场关心的功能展开。语音助手可以查询和发起操作，写入前有确认环节。学校端可管理名单并批量导入成绩。"],
- ["前面讲的，都是学校这边看见的小安。家里发生的事，只有父母知道。假如小安跟父母说：“我愿意给同桌讲题，可站起来面对全班就有点紧张。”请看右边，家长可以通过“成长关注”告诉老师。下次小组讨论，老师就可以留意小安讲题时是否自在。家校还可以跟他商量，先试着讲给两三个同学听，或者用一次亲子任务在家练一练。\n\n我们希望，今天这条记录能让远方的父母和孩子多聊几句。也希望三年后，当孩子翻开自己的成长档案，还能指着其中一页说：“这件事我记得，我来讲给你听。”","指向“成长关注”，看向听众；最后一页用整张闭环图收尾。"],
  ["最后用一张图把整个系统串起来。上面这一圈是最主要的闭环：老师布置任务，家庭带着孩子实践并提交记录，老师批阅点评，家长在教师反馈和成长档案里回看，然后回到起点，进入下一周。下面三条线是它的来源：老师看见的校园观察、家长说的成长关注、孩子说的小心事，最终都汇进成长档案。AI 在其中只负责起草，任务、点评和推送都要人确认才会生效。","先沿着五步讲完一圈，再指下面三条线，最后停在成长档案上。"],
+ ["这一页是系统里真实跑出来的数据。21 位老师参加内测，全校 923 名学生的名单和 923 个家长账号都已经导入，并且每个家长都绑定到了自己的孩子，一共 24 个班级。从 11 月 19 日到现在，老师一共记下 109 条校园观察，其中 100 条已经推送给家长，累计通知 333 人次，涉及 114 名学生，剩下的还在草稿或审核中。家长那边提了 6 条成长关注，老师已经回应 3 条。目前有 190 个家庭激活了账号，其余名单要等管理员激活后才能登录。","先指四个数字，再讲“成长记录”这一栏。数字截至 12 月 21 日，现场可以按最新后台数据更新。"],
+ ["最后讲下一步。前面这些功能，都建立在作业和考试的数据上；下一阶段，我们要把内容的源头也握在学校自己手里。第一，自有题库：作业和考试用过的每一道题自动入库，标注知识点、难度和来源，三年下来，学校就有一份属于自己的题库资产。第二，自由组卷：按班级、学科、知识点和难度自由抽题成卷，AI 学情分析指出哪一块薄弱，组卷时就多抽哪一块。第三，作业 AI 批改：拍照即批，客观题自动判分，主观题给出批注和评分建议，老师复核后生效。第四，考试 AI 阅卷：整张卷子批量扫描阅卷，成绩、错题和知识点掌握度一次生成，直接回到学情分析和成长档案。\n\n题目进题库，题库组试卷，试卷经 AI 批改和阅卷，结果回流学情，学情再指导下一次组卷。老师从重复批改里抽身，把时间留给讲评和沟通。\n\n时间上也有明确安排：2027 年 1 月底完成整体研发，2 月底内测结束、正式上线。","按 01 到 04 依次讲，再讲闭环，最后落到两个时间节点上。AI 的结果仍由老师确认后生效。"],
+ ["今天的汇报就到这里。今天讲的每一条，都来自这一个多月老师和家长的真实使用。不足之处，请各位领导、老师多提意见，我们继续改。谢谢大家。","留出提问时间。补充演示在左下角目录里，可以按现场关心的问题展开。"],
  ["老师可以直接布置班级任务。今天我们走另一个方向，从家庭反馈开始。家长提出困扰，老师决定如何回应，孩子参与实践，老师再根据实际过程给反馈。下一周，档案就是讨论的起点。","强调 AI 草稿需要老师核实和确认。"],
  ["把“培养主动性”缩小成一个能观察的动作，就是请孩子自己选第一项。即使今天只圈出第一题，老师也知道他卡在哪儿，下一步能给出更具体的建议。","请听众试着说一句不会催促孩子的开场白。"],
  ["接下来我切换家长和教师视角。大家可以留意，家长记录的那句话会出现在批阅页，老师给出的建议也能在档案里回看。","按蓝色按钮走完五步。可以改写家庭记录，再填写点评。示例草稿已预置，改写家庭记录后请相应调整点评。"],
  ["先看小禾的成长时间线：家里的记录、孩子提交的记录和第二天的课堂表现连在一条线上。远方的父母在成长档案里看到这些，就能顺着具体的小事跟孩子聊。","点击截图可放大，再点图片查看细节。现场操作请用窗口投屏，建议准备好演示账号。"]
 ];
-const mainCount=13;
+const mainCount=15;
 let resume=0;
 $('#extras').onclick=()=>$('#menu').click();
 $('#speech p').style.whiteSpace='pre-line';
@@ -619,7 +678,7 @@ pages.forEach((page,i)=>{
   dot.title=number(i<mainCount?i:i-mainCount)+' '+page.dataset.title;
   dot.setAttribute('aria-label',dot.title);
 });
-const chapters={0:'主讲 · 小安家里的两通电话',5:'主讲 · 系统功能',[mainCount]:'补充演示'};
+const chapters={0:'主讲 · 小安家里的两通电话',5:'主讲 · 系统功能',12:'主讲 · 现状与建设方向',14:'主讲 · 致谢',[mainCount]:'补充演示'};
 pages.forEach((page,i)=>{
   if(i in chapters){
     const heading=document.createElement('strong');
@@ -640,7 +699,7 @@ function go(i){
   const extra=i>=mainCount;
   if(!extra)resume=i;
   if(i===3)all('#set6 button')[1].click();
-  selectButton('nav',extra?-1:[0,1,2,3,4,5,5,5,5,5,5,6,7][i]);
+  selectButton('nav',extra?-1:[0,1,2,3,4,5,5,5,5,5,5,6,7,8,9][i]);
   selectButton('#dots',i);
   all('#dots button').forEach((dot,n)=>dot.hidden=(n>=mainCount)!==extra);
   const position=extra?i-mainCount:i;
