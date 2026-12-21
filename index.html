@@ -61,6 +61,9 @@ p{color:var(--soft);line-height:1.8}
 .cards img{width:4.4rem;height:4.4rem;object-fit:contain;margin-bottom:1rem}
 .cards h3{margin-bottom:.8rem}
 .cards b{display:block;color:var(--blue);font-size:.89rem;margin:1.2rem 0 0;padding-top:1rem;border-top:1px solid var(--line)}
+.sources img{width:3.4rem;height:3.4rem;margin-bottom:.7rem}
+.sources b{margin-top:.8rem;padding-top:.7rem}
+section:has(.sources){padding:.8rem 0}
 .steps{display:grid;grid-template-columns:repeat(5,1fr);margin:2.4rem 0 1.6rem;position:relative;gap:1.5rem}
 .steps:before{content:"";position:absolute;left:1rem;right:1rem;top:1.45rem;height:2px;background:linear-gradient(90deg,#157cf7,#37b29c)}
 .steps b{display:grid;place-items:center;width:3rem;height:3rem;background:#0869d8;color:white;border-radius:50%;position:relative;outline:.42rem solid #e4f4ff;font:700 1.18rem Arial}
@@ -260,7 +263,7 @@ h1{font-size:min(3.1rem,3.6vw)}
 <header>
 <button class="brand" data-page="0"><img data-img="logo" alt="">凌田家校</button>
 <nav aria-label="汇报章节">
-<button data-page="0">开场</button><button data-page="1">第一通电话</button><button data-page="2">校园观察</button><button data-page="3">第二通电话</button><button data-page="4">学期档案</button><button data-page="5">系统功能</button><button data-page="10">家校携手</button>
+<button data-page="0">开场</button><button data-page="1">第一通电话</button><button data-page="2">校园观察</button><button data-page="3">第二通电话</button><button data-page="4">学期档案</button><button data-page="6">系统功能</button><button data-page="11">家校携手</button>
 </nav>
 <div class="row"><button id="cast" class="outline"><i class="castIcon"></i>窗口投屏</button><button id="full" title="全屏切换 F" aria-label="全屏切换">⛶</button></div>
 </header>
@@ -353,27 +356,23 @@ h1{font-size:min(3.1rem,3.6vw)}
 
 
 
-<section data-title="课堂讲评">
-  <div class="topic">
-    <div>
-      <div class="kicker">已实现功能 · 课堂投屏</div>
-      <h2>一道题答错了，<br><em>老师怎么讲？</em></h2>
-      <p class="lead">把手机拍下的答卷放到教室大屏，先让学生说出解题思路，再对照批注讲。</p>
-      <div class="choices" id="set0"></div>
-      <div class="desc" aria-live="polite"><h3></h3><p></p></div>
-      <div class="path"></div>
-    </div>
-    <figure><button aria-label="放大页面截图"><img alt=""></button>
-      <figcaption>项目页面渲染 · 示例数据　＋ 放大</figcaption>
-    </figure>
-  </div>
+<section data-title="档案从哪里来">
+<div class="kicker">成长档案 · 三个来源</div>
+<h2>这份档案，<em>从哪里来？</em></h2>
+<p>小安的学期档案里，不只有数学课上的那两根纸条。老师看见的、作业和考试里留下的、家里发生的，都会汇进同一份档案。</p>
+<div class="cards sources">
+<article class="panel"><img data-img="teacher" alt=""><h3>老师看见的</h3><p>课堂上的校园观察：谁在什么时候，做了什么。</p><b>刚才已经看过</b></article>
+<article class="panel"><img data-img="student" alt=""><h3>作业与考试里留下的</h3><p>每一次提交、每一处错题，都会成为记录。</p><b>接下来五页</b></article>
+<article class="panel"><img data-img="parents" alt=""><h3>家里发生的</h3><p>家长把在家看到的写进成长关注，老师才能接着跟进。</p><b>最后回到这里</b></article>
+</div>
+<div class="band"><b>接下来</b><span>沿着一张答卷往下走：收发、批改、讲评、学情，再到日常跟进。</span></div>
 </section>
 <section data-title="作业收发">
   <div class="topic">
     <div>
       <div class="kicker">已实现功能 · 日常作业</div>
       <h2>从一份题单到<br><em>一次家庭提交</em></h2>
-      <p class="lead">家长需要知道做哪些题、交到哪里，老师也需要知道谁已提交。</p>
+      <p class="lead">档案里不只有老师看见的一幕，还有小安每天交上来的作业。家长需要知道做哪些题、交到哪里，老师也需要知道谁已提交。</p>
       <div class="choices" id="set1"></div>
       <div class="desc" aria-live="polite"><h3></h3><p></p></div>
       <div class="path"></div>
@@ -388,8 +387,23 @@ h1{font-size:min(3.1rem,3.6vw)}
     <div>
       <div class="kicker">已实现功能 · 作业与考试</div>
       <h2>批改以后，<br><em>还要知道错在哪儿</em></h2>
-      <p class="lead">把答卷上的符号和具体题目、知识点关联起来，老师就有了下一次讲评的依据。</p>
+      <p class="lead">交上来的答卷，批改不只是打分。把答卷上的符号和具体题目、知识点关联起来，老师就有了下一次讲评的依据。</p>
       <div class="choices" id="set2"></div>
+      <div class="desc" aria-live="polite"><h3></h3><p></p></div>
+      <div class="path"></div>
+    </div>
+    <figure><button aria-label="放大页面截图"><img alt=""></button>
+      <figcaption>项目页面渲染 · 示例数据　＋ 放大</figcaption>
+    </figure>
+  </div>
+</section>
+<section data-title="课堂讲评">
+  <div class="topic">
+    <div>
+      <div class="kicker">已实现功能 · 课堂投屏</div>
+      <h2>一道题答错了，<br><em>老师怎么讲？</em></h2>
+      <p class="lead">批改过的答卷还能回到课堂。把手机拍下的答卷放到教室大屏，先让学生说出解题思路，再对照批注讲。</p>
+      <div class="choices" id="set0"></div>
       <div class="desc" aria-live="polite"><h3></h3><p></p></div>
       <div class="path"></div>
     </div>
@@ -403,7 +417,7 @@ h1{font-size:min(3.1rem,3.6vw)}
     <div>
       <div class="kicker">已实现功能 · 学情分析</div>
       <h2>同一张答卷，<br><em>家校关注点不同</em></h2>
-      <p class="lead">老师要判断哪些内容值得全班重讲，家庭更关心孩子下次可以怎么练。</p>
+      <p class="lead">一次次作业和考试连起来，就是学情。老师要判断哪些内容值得全班重讲，家庭更关心孩子下次可以怎么练。</p>
       <div class="choices" id="set3"></div>
       <div class="desc" aria-live="polite"><h3></h3><p></p></div>
       <div class="path"></div>
@@ -418,7 +432,7 @@ h1{font-size:min(3.1rem,3.6vw)}
     <div>
       <div class="kicker">已实现功能 · 协作工具</div>
       <h2>从日常记录，<br><em>到持续跟进</em></h2>
-      <p class="lead">一条点评、一次回访、一份学生分享，都能成为下一次家校交流的起点。</p>
+      <p class="lead">记录多了，还需要有人跟进。一条点评、一次回访、一份学生分享，都能成为下一次家校交流的起点。</p>
       <div class="choices" id="set4"></div>
       <div class="desc" aria-live="polite"><h3></h3><p></p></div>
       <div class="path"></div>
@@ -504,7 +518,7 @@ h1{font-size:min(3.1rem,3.6vw)}
 <div class="row"><h3>小程序窗口投屏</h3><button data-close id="end">关闭 ×</button></div>
 <div id="setup"><p>在电脑微信或微信开发者工具中打开凌田家校。点击下方按钮，在浏览器的“窗口”列表中选择小程序窗口。</p>
 <p>画面将在右侧持续显示。请在小程序窗口操作，回到本页用方向键或底部按钮翻页。收起后仍保持连接。</p>
-<p id="status" role="status"></p><button id="share" class="primary">选择窗口</button><button data-page="14">查看离线截图</button></div>
+<p id="status" role="status"></p><button id="share" class="primary">选择窗口</button><button data-page="15">查看离线截图</button></div>
 
 </dialog>
 <script>
@@ -531,8 +545,8 @@ const notes = [
  ['小安平时跟爷爷奶奶一起生活，爸爸妈妈在外工作。请看左边，父母很想听听孩子一天的见闻。再看中间，小安觉得今天挺平常，说了句“还好”。可右边的数学老师还记得，同桌没听懂分数怎么比大小，小安画了两根一样长的纸条，换了种讲法。家人熟悉他在家里的样子，老师看得见他怎么和同学相处。把两边的细节放在一起，我们才更了解他。老师看见了这一幕，怎样才能让在外的父母也知道呢？','从左到右指向三个人，问完再翻页。'],
  ['大家看这条观察。同桌没听懂，小安就换了个办法，画出两根一样长的纸条。数学老师可以说一段话或打字记下来，AI 整理后，老师逐个核对学生、接收的家长和文案。这里由科任老师提交，班主任审核通过后，记录就推送给对应的家长。这条记录到了家长那边，会让今晚的电话有什么不同？我们换到小安父母这一边看一眼。','指向引文中的两根纸条。需要展示细节时点“分人校对”和“班主任审核”。'],
  ['请看小安家长打开的成长档案，老师写的正是刚才那两根纸条。想象一下，今晚电话接通了，爸爸妈妈可以这样问。\n\n“小安，听说你今天画纸条给同桌讲分数了。你能不能也画给我看看？”\n\n让小安慢慢讲。他也许会讲，为什么两根纸条得一样长。也许他还会说，自己是怎么发现同桌没听懂的。这通电话聊完了，等到学期末，小安和爸爸妈妈还能一起回看这件事吗？','指向右侧教师观察，再读蓝框里的话。读完停三秒，给孩子留出接话的时间。'],
- ['刚才我们看的是小安一节数学课里的几分钟。到了学期末，这件小事还在。爸爸妈妈可以和他一起翻开这个学期的档案，问一句：“还记得那两根纸条吗？”也可以让他自己选：“这学期哪件事你最想记住？为什么？”\n\n这样的档案，每个学期都有一份。等到初三毕业，六个学期放在一起，就是小安自己的三年成长记录。对常年在外务工的父母来说，很多时刻他们很难亲眼看到，但以后仍然可以坐在孩子身边，翻到某一天，听他讲起当时的自己。那孩子讲给父母听的事，老师又怎么知道呢？','先指档案里的纸条，停两秒。再沿示意图从初一上指到初三下，留三秒看图。'],
- ['假如小安跟父母说：“我愿意给同桌讲题，可站起来面对全班就有点紧张。”请看右边，家长可以通过“成长关注”告诉老师。下次小组讨论，老师就可以留意小安讲题时是否自在。家校还可以跟他商量，先试着讲给两三个同学听，或者用一次亲子任务在家练一练。\n\n我们希望，今天这条记录能让远方的父母和孩子多聊几句。也希望三年后，当孩子翻开自己的成长档案，还能指着其中一页说：“这件事我记得，我来讲给你听。”','指向“成长关注”，最后看向听众，停在这一页。'],
+ ['刚才我们看的是小安一节数学课里的几分钟。到了学期末，这件小事还在。爸爸妈妈可以和他一起翻开这个学期的档案，问一句：“还记得那两根纸条吗？”也可以让他自己选：“这学期哪件事你最想记住？为什么？”\n\n这样的档案，每个学期都有一份。等到初三毕业，六个学期放在一起，就是小安自己的三年成长记录。对常年在外务工的父母来说，很多时刻他们很难亲眼看到，但以后仍然可以坐在孩子身边，翻到某一天，听他讲起当时的自己。那这份档案里的点点滴滴，都是从哪里来的呢？','先指档案里的纸条，停两秒。再沿示意图从初一上指到初三下，留三秒看图。'],
+ ['前面讲的，都是学校这边看见的小安。家里发生的事，只有父母知道。假如小安跟父母说：“我愿意给同桌讲题，可站起来面对全班就有点紧张。”请看右边，家长可以通过“成长关注”告诉老师。下次小组讨论，老师就可以留意小安讲题时是否自在。家校还可以跟他商量，先试着讲给两三个同学听，或者用一次亲子任务在家练一练。\n\n我们希望，今天这条记录能让远方的父母和孩子多聊几句。也希望三年后，当孩子翻开自己的成长档案，还能指着其中一页说：“这件事我记得，我来讲给你听。”','指向“成长关注”，最后看向听众，停在这一页。'],
  ['老师可以直接布置班级任务。今天我们走另一个方向，从家庭反馈开始。家长提出困扰，老师决定如何回应，孩子参与实践，老师再根据实际过程给反馈。下一周，档案就是讨论的起点。','强调 AI 草稿需要老师核实和确认。'],
  ['把“培养主动性”缩小成一个能观察的动作，就是请孩子自己选第一项。即使今天只圈出第一题，老师也知道他卡在哪儿，下一步能给出更具体的建议。','请听众试着说一句不会催促孩子的开场白。'],
  ['接下来我切换家长和教师视角。大家可以留意，家长记录的那句话会出现在批阅页，老师给出的建议也能在档案里回看。','按蓝色按钮走完五步。可以改写家庭记录，再填写点评。示例草稿已预置，改写家庭记录后请相应调整点评。'],
@@ -542,10 +556,10 @@ const notes = [
 
 
 ];
-notes.splice(10,0,...[["把手机拍下的答卷放到教室大屏，先让学生说出解题思路，再对照批注讲。", "点开电脑看板，先请听众判断第二题错在哪里。说明小程序的课堂投屏是教师教学功能，右上角的窗口投屏是本次汇报的演示工具。"], ["家长需要知道做哪些题、交到哪里，老师也需要知道谁已提交。", "按顺序切换题库、新建作业和家庭作答，特别指出是否通知家长、是否允许上传是两个独立选项。"], ["把答卷上的符号和具体题目、知识点关联起来，老师就有了下一次讲评的依据。", "日常作业看原图，考试看批改台。两条流程都需要教师复核。同步前请核对学生与题目，修改分数后再次同步。"], ["老师要判断哪些内容值得全班重讲，家庭更关心孩子下次可以怎么练。", "结合示例讲清口径。班级出错率按出错学生去重，个人按出错题次计算，掌握度看得分率。页面数字均为演示数据。"], ["一条点评、一次回访、一份学生分享，都能成为下一次家校交流的起点。", "选择现场关心的角色展开。语音助手可以查询和发起操作，写入前有确认环节。学校端可管理名单并批量导入成绩。"]]);
+notes.splice(10,0,...[["到这里，我们看的是老师看见的小安。可一份档案不可能只靠课堂上的偶然一瞥。它还有两个来源：小安每天交上来的作业和考试，以及家里发生的事。接下来我们沿着一张答卷往下走，看它怎样变成档案里的一页，最后再回到家里。", "先指三张卡片：左边已经讲过，中间是接下来要讲的，右边最后回到。"], ["刚才的档案里，除了那两根纸条，还有小安每天交上来的作业。作业从哪里来？老师从校内题库选题，组成一份日常作业发给班级；家长和学生从首页进入，按要求作答，拍照提交。家长需要知道做哪些题、交到哪里，老师也需要知道谁已提交。", "按顺序切换题库、新建作业和家庭作答，特别指出是否通知家长、是否允许上传是两个独立选项。"], ["作业交上来以后，批改的不只是对错。原图批改可以直接在作答位置改判；考试用批改台按名单采集和复核；确认之后，把每道题关联到知识点，同步进学情。把答卷上的符号和具体题目、知识点关联起来，老师就有了下一次讲评的依据。", "日常作业看原图，考试看批改台。两条流程都需要教师复核。同步前请核对学生与题目，修改分数后再次同步。"], ["批改完的答卷不只是存档，还能回到课堂。比如小禾这道 5/6 和 7/9 的比较题，老师把原图放到大屏，先请学生说出思路，再对照批注把通分这一步讲清楚。", "点开电脑看板，先请听众判断第二题错在哪里。说明小程序的课堂投屏是教师教学功能，右上角的窗口投屏是本次汇报的演示工具。"], ["一道错题是偶然，一学期的错题连起来看才是学情。老师按知识点看班级出错人数和掌握度，判断哪些内容值得全班重讲；家庭看的是孩子自己的趋势，和下次可以怎么练。", "结合示例讲清口径。班级出错率按出错学生去重，个人按出错题次计算，掌握度看得分率。页面数字均为演示数据。"], ["前面这些记录，最后都要有人跟进。老师用语音助手查记录、发点评，用待办提醒约定下一次回访；学生可以在学习园地分享自己的做法；学校导入成绩后，家庭也能及时看到。一条点评、一次回访、一份学生分享，都能成为下一次家校交流的起点。", "选择现场关心的功能展开。语音助手可以查询和发起操作，写入前有确认环节。学校端可管理名单并批量导入成绩。"]]);
 const tail=notes.splice(5,5);
 notes.push(...tail);
-const mainCount=11;
+const mainCount=12;
 let resume=0;
 $('#extras').onclick=()=>$('#menu').click();
 $('#speech p').style.whiteSpace='pre-line';
@@ -593,7 +607,7 @@ function go(i){
   const extra=i>=mainCount;
   if(!extra)resume=i;
   if(i===3)all('#set6 button')[1].click();
-  selectButton('nav',extra?-1:[0,1,2,3,4,5,5,5,5,5,6][i]);
+  selectButton('nav',extra?-1:[0,1,2,3,4,5,5,5,5,5,5,6][i]);
   selectButton('#dots',i);
   all('#dots button').forEach((dot,n)=>dot.hidden=(n>=mainCount)!==extra);
   const position=extra?i-mainCount:i;
